@@ -19,6 +19,7 @@ const scenery = {
       { x: 1100, width: 80, height: 250, speedX: -2 }
     ],
   },
+ 
   lamp: {
     imageUrl: "images/backgrounds/lamp.png",
     loopWidth: 1400,
@@ -28,4 +29,5 @@ const scenery = {
       { x: 1050, width: 50, height: 150, speedX: -3 }
     ],
   },
-};
+};p
+01462
